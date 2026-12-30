@@ -3,28 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The personal homepage of Sean — a small corner of the internet for curiosity, ideas, and getting started.">
-  <meta name="theme-color" content="#101512">
-  <title>Sean — A little corner of the internet</title>
+  <meta name="description" content="Sean's personal site for projects, ideas, and things in progress.">
+  <meta name="theme-color" content="#f8f9f6">
+  <title>Sean — Personal Site</title>
   <style>
-    :root {
-      color-scheme: dark;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      color: #f1f2e8;
-      background: #101512;
-      font-synthesis: none;
-      text-rendering: optimizeLegibility;
-      -webkit-font-smoothing: antialiased;
-    }
+    :root { color-scheme: light; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #26322d; background: #f8f9f6; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
     * { box-sizing: border-box; }
     body {
       min-width: 320px;
       min-height: 100vh;
       margin: 0;
       overflow-x: hidden;
-      background:
-        radial-gradient(ellipse at 78% 45%, rgb(101 125 79 / 13%), transparent 36rem),
-        #101512;
+      background: #f8f9f6;
     }
     a { color: inherit; }
     .shell { width: min(100% - 3rem, 1180px); margin-inline: auto; }
@@ -33,39 +23,75 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 1px solid rgb(241 242 232 / 10%);
+      border-bottom: 1px solid #e4e8e2;
     }
     .wordmark { display: flex; align-items: center; gap: .75rem; font-size: .95rem; font-weight: 650; letter-spacing: -.02em; }
-    .mark { display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid rgb(220 231 188 / 42%); border-radius: 50%; color: #dce7bc; font-family: Georgia, serif; font-size: 1.1rem; font-style: italic; }
-    .nav-note { color: #a0a79a; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; }
+    .mark { display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid #c8d1c6; border-radius: 50%; color: #506a59; font-family: Georgia, serif; font-size: 1.1rem; font-style: italic; }
+    .nav-note { color: #65736a; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; }
     main { position: relative; display: grid; min-height: calc(100vh - 155px); grid-template-columns: minmax(0, 1.2fr) minmax(280px, .8fr); align-items: center; gap: clamp(3rem, 8vw, 8rem); padding-block: 5rem 6rem; }
     .copy { position: relative; z-index: 1; }
-    .eyebrow { display: flex; align-items: center; gap: .7rem; margin: 0 0 2rem; color: #bdc5a6; font-size: .72rem; font-weight: 650; letter-spacing: .18em; text-transform: uppercase; }
-    .eyebrow::before { width: 25px; height: 1px; background: #bdc5a6; content: ""; }
-    h1 { max-width: 720px; margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(4.4rem, 10vw, 8.7rem); font-weight: 400; letter-spacing: -.075em; line-height: .88; }
-    h1 span { display: block; color: #dce7bc; font-style: italic; }
-    .intro { max-width: 440px; margin: 2.25rem 0 0; color: #b0b6ac; font-size: clamp(1.05rem, 2vw, 1.2rem); line-height: 1.8; }
-    .seal-intro { max-width: 470px; margin-top: 2rem; padding-left: 1rem; border-left: 1px solid #68745e; }
-    .seal-heading { margin: 0 0 .55rem; color: #dce7bc; font-size: .72rem; font-weight: 650; letter-spacing: .14em; text-transform: uppercase; }
-    .seal-intro p:not(.seal-heading) { margin: 0; color: #929c91; font-size: .88rem; line-height: 1.75; }
-    .seal-intro a { display: inline-block; margin-top: .7rem; color: #c5d19f; font-size: .78rem; text-decoration: none; }
-    .seal-intro a:hover { color: #eef3d9; }
-    .signature { display: flex; align-items: center; gap: 1rem; margin-top: 2.5rem; color: #e7e9dd; font-size: .88rem; }
+    .eyebrow { display: flex; align-items: center; gap: .7rem; margin: 0 0 2rem; color: #687d6c; font-size: .72rem; font-weight: 650; letter-spacing: .18em; text-transform: uppercase; }
+    .eyebrow::before { width: 25px; height: 1px; background: #809481; content: ""; }
+    h1 { max-width: 720px; margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(4.4rem, 10vw, 8.7rem); font-weight: 400; letter-spacing: -.075em; line-height: .88; color: #26322d; }
+    h1 span { display: block; color: #68816c; font-style: italic; }
+    .intro { max-width: 440px; margin: 2.25rem 0 0; color: #657169; font-size: clamp(1.05rem, 2vw, 1.2rem); line-height: 1.8; }
+    .seal-intro { max-width: 470px; margin-top: 2rem; padding-left: 1rem; border-left: 1px solid #b9c8b8; }
+    .seal-heading { margin: 0 0 .55rem; color: #526c57; font-size: .72rem; font-weight: 650; letter-spacing: .14em; text-transform: uppercase; }
+    .seal-intro p:not(.seal-heading) { margin: 0; color: #78837a; font-size: .88rem; line-height: 1.75; }
+    .seal-intro a { display: inline-block; margin-top: .7rem; color: #526c57; font-size: .78rem; text-decoration: none; }
+    .seal-intro a:hover { color: #263b2a; }
+    .signature { display: flex; align-items: center; gap: 1rem; margin-top: 2.5rem; color: #536057; font-size: .88rem; }
     .signature::before { width: 38px; height: 1px; background: #68745e; content: ""; }
     .art { position: relative; display: grid; min-height: 440px; place-items: center; }
-    .seal-card { position: relative; width: min(100%, 410px); padding: 1rem 1rem 1.25rem; border: 1px solid rgb(220 231 188 / 17%); border-radius: 18px; background: linear-gradient(145deg, rgb(220 231 188 / 6%), rgb(220 231 188 / 1%) 55%), #141b16; box-shadow: 0 28px 80px rgb(0 0 0 / 24%), 0 0 80px rgb(177 196 133 / 7%); animation: float 8s ease-in-out infinite; }
-    .card-top { display: flex; align-items: center; justify-content: space-between; padding: .2rem .35rem .8rem; border-bottom: 1px solid rgb(220 231 188 / 12%); color: #839077; font-size: .63rem; letter-spacing: .15em; text-transform: uppercase; }
+    .play-card { position: relative; width: min(100%, 410px); padding: 1rem 1rem 1.25rem; border: 1px solid #d9dfd5; border-radius: 14px; background: #eeefe8; box-shadow: 0 20px 60px rgb(43 61 47 / 7%); }
+    .card-top { display: flex; align-items: center; justify-content: space-between; padding: .2rem .35rem .8rem; border-bottom: 1px solid #edf0eb; color: #8b978d; font-size: .63rem; letter-spacing: .15em; text-transform: uppercase; }
     .card-dots { display: flex; gap: 5px; }
-    .card-dots i { width: 5px; height: 5px; border-radius: 50%; background: #839077; opacity: .65; }
-    .ascii-seal { margin: 0; padding: 1.25rem 0 .5rem; color: #dce7bc; font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 600; line-height: 1.3; text-align: center; text-shadow: 0 0 22px rgb(220 231 188 / 16%); white-space: pre; }
-    .ascii-animation { display: grid; min-height: 255px; place-items: center; }
-    .ascii-animation .ascii-seal { grid-area: 1 / 1; animation: sealFrames 3.6s steps(1, end) infinite; }
-    .ascii-animation .frame-two { animation-name: sealFrameTwo; }
-    .ascii-animation .frame-three { animation-name: sealFrameThree; }
-    .seal-note { margin: .65rem 0 0; color: #929c88; font-family: Georgia, serif; font-size: .94rem; font-style: italic; text-align: center; }
-    .caption { position: absolute; right: -1.8rem; bottom: 12%; color: #7f8976; font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; writing-mode: vertical-rl; }
-    footer { display: flex; justify-content: space-between; gap: 1rem; padding-block: 1.2rem; border-top: 1px solid rgb(241 242 232 / 10%); color: #7f8976; font-size: .75rem; letter-spacing: .04em; }
-    footer span:last-child { color: #a0a79a; }
+    .card-dots i { width: 6px; height: 6px; border-radius: 0; background: #91a66e; opacity: .9; }
+    .play-stage { position:relative; height:255px; overflow:hidden; border:1px solid #d9dfd5; background-color:#e7e9df; background-image:linear-gradient(#d7ddcf 1px,transparent 1px),linear-gradient(90deg,#d7ddcf 1px,transparent 1px); background-size:24px 24px; cursor:crosshair; touch-action:none; user-select:none; }
+    .play-stage:focus-visible { outline:2px solid #58765b; outline-offset:3px; }
+    .play-stage:after { position:absolute; right:0; bottom:21px; left:0; height:1px; background:#c2cdbb; content:""; }
+    .play-hint { position:absolute; right:12px; bottom:8px; z-index:1; margin:0; color:#829081; font-size:.62rem; letter-spacing:.08em; text-transform:uppercase; }
+    .buddy-bubble { position:absolute; top:14px; left:14px; z-index:2; max-width:calc(100% - 28px); margin:0; padding:.55rem .7rem; border:1px solid #b8c7b3; background:#f8f9f3; color:#4d6851; font-size:.72rem; line-height:1.35; box-shadow:3px 3px 0 rgb(90 120 88 / 12%); }
+    .buddy { position:absolute; top:50%; left:50%; width:104px; height:112px; transform:translate3d(0,0,0); will-change:transform; pointer-events:none; }
+    .buddy-antenna { position:absolute; top:3px; left:48px; width:8px; height:18px; background:#527653; }
+    .buddy-antenna:before { position:absolute; top:-5px; left:-3px; width:14px; height:8px; border:2px solid #527653; background:#e6bd68; content:""; }
+    .buddy-shell { position:absolute; top:20px; left:5px; width:94px; height:72px; border:3px solid #385f41; background:#b9ce96; box-shadow:5px 5px 0 #c4d2b7; }
+    .buddy-ear { position:absolute; top:-10px; width:19px; height:16px; border:3px solid #385f41; background:#b9ce96; }
+    .buddy-ear.left { left:6px; transform:rotate(-32deg); }
+    .buddy-ear.right { right:6px; transform:rotate(32deg); }
+    .buddy-eyes { position:absolute; top:22px; right:15px; left:15px; display:flex; justify-content:space-between; }
+    .buddy-eye { display:grid; width:17px; height:20px; place-items:center; background:#f7f8ee; }
+    .buddy-pupil { width:7px; height:9px; background:#35573a; transform:translate(0,0); }
+    .buddy-mouth { position:absolute; bottom:12px; left:37px; width:18px; height:5px; background:#4b6744; }
+    .buddy-cheek { position:absolute; top:48px; width:8px; height:5px; background:#d99079; opacity:.75; }
+    .buddy-cheek.left { left:10px; }
+    .buddy-cheek.right { right:10px; }
+    .buddy-feet { position:absolute; bottom:7px; left:15px; display:flex; width:74px; justify-content:space-between; }
+    .buddy-feet i { width:22px; height:13px; border:2px solid #385f41; background:#8ba878; }
+    .boop-count { position:absolute; right:12px; bottom:30px; z-index:1; padding:.35rem .5rem; border:1px solid #c9d3c4; background:#f4f5ed; color:#69806a; font-size:.62rem; letter-spacing:.08em; }
+    .play-stage.is-booped .buddy { animation:boop .38s cubic-bezier(.2,1.5,.5,1); }
+    @keyframes boop { 45% { scale:1.14 .86; } 75% { scale:.94 1.08; } }
+    .seal-note { margin: .65rem 0 0; color: #879188; font-size: .78rem; text-align: center; }
+    .projects-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+    .seal-fact-card { display:grid; grid-template-columns:48px minmax(0,1fr); align-items:center; gap:.9rem; width:100%; margin:0; padding:1rem; border:1px solid #e2e8df; border-radius:12px; background:#fff; box-shadow:0 12px 32px rgb(43 61 47 / 5%); }
+    .seal-fact-icon { display:grid; width:44px; height:44px; place-items:center; border:1px solid #dce5d8; background:#f0f3eb; font-size:1.6rem; }
+    .seal-fact-kicker { margin:0 0 .25rem; color:#7b8c7b; font-size:.6rem; font-weight:650; letter-spacing:.14em; text-transform:uppercase; }
+    .seal-fact-card h3 { margin:0; color:#344b38; font-family:Georgia,"Times New Roman",serif; font-size:1.35rem; font-weight:400; }
+    .seal-fact-card p:not(.seal-fact-kicker) { margin:.45rem 0 0; color:#6f7b70; font-size:.75rem; line-height:1.55; }
+    .seal-fact-card a { display:inline-block; margin-top:.6rem; color:#58765b; font-size:.68rem; text-decoration:none; }
+    .seal-fact-card a:hover { color:#263b2a; text-decoration:underline; }
+    footer { display: flex; justify-content: space-between; gap: 1rem; padding-block: 1.2rem; border-top: 1px solid #e4e8e2; color: #88938a; font-size: .75rem; letter-spacing: .04em; }
+    footer span:last-child { color: #65736a; }
+    .projects { padding: 1rem 0 5rem; }
+    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; }
+    .section-heading h2 { margin: 0; color: #26322d; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2rem, 5vw, 3rem); font-weight: 400; letter-spacing: -.05em; }
+    .section-heading p { margin: 0; color: #78837a; font-size: .85rem; }
+    .project-card { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding: clamp(1.25rem, 4vw, 2rem); border: 1px solid #e2e8df; border-radius: 14px; background: #fff; }
+    .project-meta { margin: 0 0 .65rem; color: #708875; font-size: .68rem; font-weight: 650; letter-spacing: .15em; text-transform: uppercase; }
+    .project-card h3 { margin: 0; color: #26322d; font-size: 1.25rem; font-weight: 600; }
+    .project-card p:not(.project-meta) { max-width: 610px; margin: .6rem 0 0; color: #657169; font-size: .92rem; line-height: 1.75; }
+    .project-link { flex: 0 0 auto; padding: .75rem 1rem; border: 1px solid #cbd7ca; border-radius: 999px; color: #4e6c53; font-size: .8rem; text-decoration: none; transition: background .2s, border-color .2s; }
+    .project-link:hover { border-color: #78927b; background: #f3f7f1; }
     @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
     @keyframes sealFrames { 0%, 30% { opacity: 1; } 34%, 100% { opacity: 0; } }
     @keyframes sealFrameTwo { 0%, 32% { opacity: 0; } 35%, 63% { opacity: 1; } 67%, 100% { opacity: 0; } }
@@ -76,10 +102,13 @@
       main { min-height: auto; grid-template-columns: 1fr; gap: 1rem; padding-block: 5rem 2rem; }
       h1 { font-size: clamp(4.2rem, 17vw, 7rem); }
       .art { min-height: 310px; }
-      .seal-card { width: min(100%, 400px); }
-      .ascii-seal { font-size: clamp(1.5rem, 7vw, 2rem); }
-      .ascii-animation { min-height: 245px; }
+      .play-card { width: min(100%, 400px); }
+      .play-stage { height:245px; }
       .caption { right: -.5rem; bottom: 7%; }
+      .projects { padding-bottom: 3rem; }
+      .section-heading { align-items: start; flex-direction: column; gap: .45rem; }
+      .projects-grid { grid-template-columns:1fr; }
+      .project-card { align-items: start; flex-direction: column; gap: 1.25rem; }
       footer { padding-block: 1rem; }
     }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; } }
@@ -89,39 +118,140 @@
   <div class="shell">
     <header>
       <div class="wordmark"><span class="mark" aria-hidden="true">s</span><span>Sean</span></div>
-      <span class="nav-note">A little corner of the internet</span>
+      <a class="nav-note" href="#projects" style="text-decoration:none">Projects　↘</a>
     </header>
     <main>
       <section class="copy" aria-labelledby="greeting">
-        <p class="eyebrow">Personal homepage</p>
-        <h1 id="greeting">Hi, I’m <span>Sean.</span></h1>
-        <p class="intro">“The secret of getting ahead is getting started.” A small reminder to stay curious, make things, and begin before everything feels perfect.</p>
+        <p class="eyebrow">Personal site · Always exploring</p>
+        <h1 id="greeting">Hi, I’m<span>Sean.</span></h1>
+        <p class="intro">I like turning ideas into real things and finding my way through problems one step at a time. This is where I share what I’m making and exploring.</p>
         <div class="seal-intro">
-          <p class="seal-heading">A little about harp seals</p>
-          <p>Harp seals roam the cold North Atlantic and Arctic. They rely on sea ice to give birth, nurse their pups, and molt. Newborn pups wear a soft white coat called lanugo, which they shed at around three to four weeks.</p>
+          <p class="seal-heading">What I’m up to</p>
+          <p>I’m collecting and sharing side projects. Each one starts with a small idea and grows into something useful that can keep getting better.</p>
         </div>
         <div class="signature">Thanks for stopping by.</div>
       </section>
-      <div class="art" aria-hidden="true">
-        <div class="seal-card">
-          <div class="card-top"><span>A tiny internet classic</span><span class="card-dots"><i></i><i></i><i></i></span></div>
-          <div class="ascii-animation">
-          <pre class="ascii-seal frame-one"> /\_/\\
-( o.o )
- &gt; ^ &lt;</pre>
-          <pre class="ascii-seal frame-two"> /\_/\\
-(- o.o -)
- &gt; ^ &lt;</pre>
-          <pre class="ascii-seal frame-three"> /\_/\\
-( o.o )
- &gt; ^ &lt;  ~</pre>
+      <div class="art">
+        <div class="play-card">
+          <div class="card-top"><span>Cursor Pal · Online</span><span class="card-dots"><i></i><i></i><i></i></span></div>
+          <div class="play-stage" id="play-stage" role="group" tabindex="0" aria-label="Cursor companion. Move your cursor to make it follow you, or click to boop it.">
+            <p class="buddy-bubble" id="buddy-message" aria-live="polite">Hey! Move your cursor around.</p>
+            <div class="buddy" id="buddy" aria-hidden="true">
+              <i class="buddy-antenna"></i>
+              <div class="buddy-shell">
+                <i class="buddy-ear left"></i><i class="buddy-ear right"></i>
+                <div class="buddy-eyes"><span class="buddy-eye"><i class="buddy-pupil"></i></span><span class="buddy-eye"><i class="buddy-pupil"></i></span></div>
+                <i class="buddy-cheek left"></i><i class="buddy-cheek right"></i>
+                <i class="buddy-mouth"></i>
+              </div>
+              <div class="buddy-feet"><i></i><i></i></div>
+            </div>
+            <span class="boop-count" id="boop-count">Boops 00</span>
+            <p class="play-hint">Move or use arrows · Click to boop</p>
           </div>
-          <p class="seal-note">a little curiosity goes a long way</p>
+          <p class="seal-note">You move, I follow.</p>
         </div>
-        <span class="caption">A curious little seal · 01</span>
       </div>
     </main>
-    <footer><span>© <span id="year">2026</span> Sean</span><span>Made with curiosity.</span></footer>
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Projects & curiosities</h2>
+        <p>Things I’m building and learning along the way.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div>
+            <p class="project-meta">Side project</p>
+            <h3>MealDay</h3>
+            <p>MealDay is a personal project about everyday meals, exploring a simpler way to answer the familiar question: “What should I eat today?”</p>
+          </div>
+          <a class="project-link" href="https://github.com/bearhsiang/MealDay" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="seal-fact-card" aria-labelledby="harbor-seal-title">
+          <span class="seal-fact-icon" aria-hidden="true">🦭</span>
+          <div>
+            <p class="seal-fact-kicker">Fun fact</p>
+            <h3 id="harbor-seal-title">Harbor seal</h3>
+            <p>A harbor seal pup can swim and dive just hours after birth.</p>
+            <a href="https://en.wikipedia.org/wiki/Harbor_seal" target="_blank" rel="noopener noreferrer">Read more ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <footer><span>© <span id="year">2026</span> Sean</span><span>Stay curious. Keep making.</span></footer>
   </div>
+  <script>
+    (() => {
+      const stage = document.getElementById('play-stage');
+      const buddy = document.getElementById('buddy');
+      const pupils = [...document.querySelectorAll('.buddy-pupil')];
+      const message = document.getElementById('buddy-message');
+      const count = document.getElementById('boop-count');
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let targetX = 0, targetY = 0, x = 0, y = 0, velocityX = 0, velocityY = 0;
+      let frame = 0, boops = 0;
+
+      function moveTarget(clientX, clientY) {
+        const bounds = stage.getBoundingClientRect();
+        targetX = Math.max(-bounds.width / 2 + 62, Math.min(bounds.width / 2 - 62, clientX - bounds.left - bounds.width / 2));
+        targetY = Math.max(-bounds.height / 2 + 68, Math.min(bounds.height / 2 - 68, clientY - bounds.top - bounds.height / 2));
+        const gazeX = Math.max(-4, Math.min(4, (clientX - bounds.left - bounds.width / 2) / 16));
+        const gazeY = Math.max(-3, Math.min(3, (clientY - bounds.top - bounds.height / 2) / 18));
+        pupils.forEach(pupil => { pupil.style.transform = `translate(${gazeX}px,${gazeY}px)`; });
+        if (reduceMotion) {
+          x = targetX; y = targetY;
+          buddy.style.transform = `translate3d(${x}px,${y}px,0)`;
+        } else if (!frame) frame = requestAnimationFrame(chase);
+      }
+      function chase() {
+        velocityX = (velocityX + (targetX - x) * .12) * .72;
+        velocityY = (velocityY + (targetY - y) * .12) * .72;
+        x += velocityX; y += velocityY;
+        const tilt = Math.max(-7, Math.min(7, velocityX * .9));
+        buddy.style.transform = `translate3d(${x}px,${y}px,0) rotate(${tilt}deg)`;
+        if (Math.abs(targetX - x) + Math.abs(targetY - y) + Math.abs(velocityX) + Math.abs(velocityY) > .45) {
+          frame = requestAnimationFrame(chase);
+        } else {
+          x = targetX; y = targetY;
+          buddy.style.transform = `translate3d(${x}px,${y}px,0)`;
+          frame = 0;
+        }
+      }
+      function boop() {
+        boops++;
+        count.textContent = `Boops ${String(boops).padStart(2, '0')}`;
+        message.textContent = ['Hehe, again!', 'Whoa, booped!', 'That makes ' + boops + ' boops!'][(boops - 1) % 3];
+        stage.classList.remove('is-booped');
+        void stage.offsetWidth;
+        stage.classList.add('is-booped');
+      }
+      stage.addEventListener('pointerenter', () => { message.textContent = 'Hey, you’re here!'; });
+      stage.addEventListener('pointermove', event => moveTarget(event.clientX, event.clientY));
+      stage.addEventListener('pointerleave', () => {
+        targetX = 0; targetY = 0;
+        pupils.forEach(pupil => { pupil.style.transform = 'translate(0,0)'; });
+        message.textContent = 'I’ll be right here when you get back.';
+        if (reduceMotion) {
+          x = 0; y = 0; buddy.style.transform = 'translate3d(0,0,0)';
+        } else if (!frame) frame = requestAnimationFrame(chase);
+      });
+      stage.addEventListener('pointerdown', boop);
+      stage.addEventListener('keydown', event => {
+        const nudge = 24;
+        if (event.key === 'ArrowLeft') targetX -= nudge;
+        else if (event.key === 'ArrowRight') targetX += nudge;
+        else if (event.key === 'ArrowUp') targetY -= nudge;
+        else if (event.key === 'ArrowDown') targetY += nudge;
+        else if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); boop(); return; }
+        else return;
+        event.preventDefault();
+        const bounds = stage.getBoundingClientRect();
+        targetX = Math.max(-bounds.width / 2 + 62, Math.min(bounds.width / 2 - 62, targetX));
+        targetY = Math.max(-bounds.height / 2 + 68, Math.min(bounds.height / 2 - 68, targetY));
+        if (reduceMotion) { x = targetX; y = targetY; buddy.style.transform = `translate3d(${x}px,${y}px,0)`; }
+        else if (!frame) frame = requestAnimationFrame(chase);
+      });
+    })();
+  </script>
 </body>
 </html>
